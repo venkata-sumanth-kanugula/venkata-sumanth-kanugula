@@ -10,6 +10,12 @@
 - Raised delivery speed **30%** with AI-assisted engineering; **80%+** test coverage on 30+ shared UI components
 - Shipped analytics dashboards tracking engagement for **10,000+ users**
 
+### AI-Assisted Engineering
+I introduced AI-assisted development to my team at Ova Innovation Labs, raising delivery speed by **30%**.
+- Daily workflow with **Claude Code**, **Cursor** and **ChatGPT Codex** for implementation, refactoring, tests and code review
+- Wrote project context files, custom coding rules and documentation so AI tools follow team conventions
+- Keep humans in the loop: AI-generated code goes through unit tests (Jest, Vitest) and peer review before release
+
 ### Tech Stack
 **Languages** ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
 
@@ -21,7 +27,7 @@
 
 **Databases & Messaging** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 
-**AI & LLM** ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-5A67D8?style=flat) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
+**AI & LLM** ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-5A67D8?style=flat) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white) ![Codex](https://img.shields.io/badge/ChatGPT_Codex-74AA9C?style=flat&logo=openai&logoColor=white)
 
 **DevOps & Cloud** ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white)
 
@@ -29,6 +35,7 @@
 
 ### Experience
 **Senior Product Development Engineer (Full Stack)** · Ova Innovation Labs · Jun 2024 – Present
+- Led adoption of AI-assisted engineering (Claude Code, Cursor, Codex), raising delivery speed 30%
 - GenAI features with OpenAI and LangChain, Next.js apps and a monorepo Chrome extension
 - Dockerized services deployed to AWS with Kubernetes and S3; CI/CD with GitHub Actions cut workflow time 30%
 - Twilio SMS/MMS broadcasts (+30% delivery efficiency) and FCM push notifications
