@@ -26,4 +26,4 @@ Generative AI product features at Ova Innovation Labs: multi-agent workflows and
 3. **[Portfolio](https://github.com/venkata-sumanth-kanugula/portfolio)** – Personal developer portfolio built with Next.js, TypeScript and Tailwind CSS.
 
 ### 🤝 Let's Connect
-Hiring for a Full Stack or Frontend role, or building something with React, Node.js or GenAI? Reach out on [LinkedIn](https://www.linkedin.com/in/venkata-sumanth-kanugula-8b1151177) or see more on my [portfolio](https://portfolio-lime-seven-71.vercel.app).
+Hiring for a Full Stack or Frontend role, or building something with React, Node.js or GenAI? Reach out on [LinkedIn](https://www.linkedin.com/in/venkata-sumanth-kanugula-8b1151177).
