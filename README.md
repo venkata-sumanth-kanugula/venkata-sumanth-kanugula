@@ -21,9 +21,9 @@
 Generative AI product features at Ova Innovation Labs: multi-agent workflows and RAG document search, alongside event-driven microservices with Kafka.
 
 ### 🚀 Featured Projects
-1. **[Next.js App Router Challenges](https://github.com/venkata-sumanth-kanugula/Activities)** – 30+ hands-on demos of SSR/SSG, Server Actions, Prisma and state management in Next.js 15. [Live](https://activities-ruby.vercel.app)
-2. **[Next Reviews](https://github.com/venkata-sumanth-kanugula/next-reviews)** – SEO-friendly reviews site using Strapi CMS, static generation and webhook-driven revalidation. [Live](https://next-reviews-sandy.vercel.app)
-3. **[Portfolio](https://github.com/venkata-sumanth-kanugula/portfolio)** – Personal developer portfolio built with Next.js, TypeScript and Tailwind CSS. [Live](https://portfolio-lime-seven-71.vercel.app)
+1. **[Next.js App Router Challenges](https://github.com/venkata-sumanth-kanugula/Activities)** – 30+ hands-on demos of SSR/SSG, Server Actions, Prisma and state management in Next.js 15.
+2. **[Next Reviews](https://github.com/venkata-sumanth-kanugula/next-reviews)** – SEO-friendly reviews site using Strapi CMS, static generation and webhook-driven revalidation.
+3. **[Portfolio](https://github.com/venkata-sumanth-kanugula/portfolio)** – Personal developer portfolio built with Next.js, TypeScript and Tailwind CSS.
 
 ### 🤝 Let's Connect
 Hiring for a Full Stack or Frontend role, or building something with React, Node.js or GenAI? Reach out on [LinkedIn](https://www.linkedin.com/in/venkata-sumanth-kanugula-8b1151177) or see more on my [portfolio](https://portfolio-lime-seven-71.vercel.app).
