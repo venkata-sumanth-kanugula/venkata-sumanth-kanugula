@@ -6,7 +6,9 @@
 - Cut page load time by **90%** migrating a WordPress site to Next.js (SSR, SSG)
 - Built GenAI features: SSE streaming, multi-agent workflows, RAG search on PostgreSQL + pgvector
 - Designed Node.js microservices with MongoDB and Kafka, secured with JWT, OAuth 2.0 and RBAC
-- Raised delivery speed **30%** with AI-assisted engineering; **80%+** test coverage on shared UI components
+- Improved app performance **20%** with code splitting, lazy loading and memoization
+- Raised delivery speed **30%** with AI-assisted engineering; **80%+** test coverage on 30+ shared UI components
+- Shipped analytics dashboards tracking engagement for **10,000+ users**
 
 ### Tech Stack
 **Languages** ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
@@ -25,8 +27,20 @@
 
 **Testing** ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white) ![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat&logo=testinglibrary&logoColor=white)
 
-### 🔭 Currently Building
-Generative AI product features at Ova Innovation Labs: multi-agent workflows and RAG document search, alongside event-driven microservices with Kafka.
+### Experience
+**Senior Product Development Engineer (Full Stack)** · Ova Innovation Labs · Jun 2024 – Present
+- GenAI features with OpenAI and LangChain, Next.js apps and a monorepo Chrome extension
+- Dockerized services deployed to AWS with Kubernetes and S3; CI/CD with GitHub Actions cut workflow time 30%
+- Twilio SMS/MMS broadcasts (+30% delivery efficiency) and FCM push notifications
+
+**Associate Analyst Software** · PurpleTalk India · Oct 2021 – Jun 2024
+- WordPress-to-Next.js migration, REST APIs with Node.js, MongoDB and Redis-backed token revocation
+- Prisma + PostgreSQL data layer, Agora real-time video, reusable component library
+
+### Achievements & Education
+- **SPARK Award (Employee of the Month)**, PurpleTalk, Aug 2022
+- **100% sprint commitment** across production releases while leading cross-functional Agile teams
+- B.Tech, Electronics and Communication Engineering, QIS Institute of Technology (2020)
 
 ### 🚀 Featured Projects
 1. **[Next.js App Router Challenges](https://github.com/venkata-sumanth-kanugula/Activities)** – 30+ hands-on demos of SSR/SSG, Server Actions, Prisma and state management in Next.js 15.
