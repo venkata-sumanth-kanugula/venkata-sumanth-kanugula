@@ -52,7 +52,7 @@ I introduced AI-assisted development to my team at Ova Innovation Labs, raising 
 ### 🚀 Featured Projects
 1. **[Next.js App Router Challenges](https://github.com/venkata-sumanth-kanugula/Activities)** – 30+ hands-on demos of SSR/SSG, Server Actions, Prisma and state management in Next.js 15.
 2. **[Next Reviews](https://github.com/venkata-sumanth-kanugula/next-reviews)** – SEO-friendly reviews site using Strapi CMS, static generation and webhook-driven revalidation.
-3. **[Portfolio](https://portfolio-venkata-sumanth.vercel.app)** – Personal developer portfolio built with Next.js, TypeScript and Tailwind CSS.
+3. **[Portfolio](https://github.com/venkata-sumanth-kanugula/portfolio)** – Personal developer portfolio built with Next.js, TypeScript and Tailwind CSS. [Live](https://portfolio-venkata-sumanth.vercel.app)
 
 ### 🤝 Let's Connect
 Hiring for a Full Stack or Frontend role, or building something with React, Node.js or GenAI? Reach out on [LinkedIn](https://www.linkedin.com/in/venkata-sumanth-kanugula).
