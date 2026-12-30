@@ -2,7 +2,7 @@
 
 **Full Stack Developer** · 5+ years building scalable web apps with React, Next.js, Node.js and TypeScript, plus Generative AI features with OpenAI, LangChain and RAG. Based in Hyderabad, India, and open to new roles.
 
-### Highlights
+### ⚡ Highlights
 - Cut page load time by **90%** migrating a WordPress site to Next.js (SSR, SSG)
 - Built GenAI features: SSE streaming, multi-agent workflows, RAG search on PostgreSQL + pgvector
 - Designed Node.js microservices with MongoDB and Kafka, secured with JWT, OAuth 2.0 and RBAC
@@ -10,13 +10,13 @@
 - Raised delivery speed **30%** with AI-assisted engineering; **80%+** test coverage on 30+ shared UI components
 - Shipped analytics dashboards tracking engagement for **10,000+ users**
 
-### AI-Assisted Engineering
+### 🤖 AI-Assisted Engineering
 I introduced AI-assisted development to my team at Ova Innovation Labs, raising delivery speed by **30%**.
 - Daily workflow with **Claude Code**, **Cursor** and **ChatGPT Codex** for implementation, refactoring, tests and code review
 - Wrote project context files, custom coding rules and documentation so AI tools follow team conventions
 - Keep humans in the loop: AI-generated code goes through unit tests (Jest, Vitest) and peer review before release
 
-### Tech Stack
+### 🛠️ Tech Stack
 **Languages** ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
 
 **Frontend** ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB) ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat) ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat&logo=reactquery&logoColor=white) ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat&logo=storybook&logoColor=white)
@@ -33,7 +33,7 @@ I introduced AI-assisted development to my team at Ova Innovation Labs, raising 
 
 **Testing** ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white) ![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat&logo=testinglibrary&logoColor=white)
 
-### Experience
+### 💼 Experience
 **Senior Product Development Engineer (Full Stack)** · Ova Innovation Labs · Jun 2024 – Present
 - Led adoption of AI-assisted engineering (Claude Code, Cursor, Codex), raising delivery speed 30%
 - GenAI features with OpenAI and LangChain, Next.js apps and a monorepo Chrome extension
@@ -44,7 +44,7 @@ I introduced AI-assisted development to my team at Ova Innovation Labs, raising 
 - WordPress-to-Next.js migration, REST APIs with Node.js, MongoDB and Redis-backed token revocation
 - Prisma + PostgreSQL data layer, Agora real-time video, reusable component library
 
-### Achievements & Education
+### 🏆 Achievements & Education
 - **SPARK Award (Employee of the Month)**, PurpleTalk, Aug 2022
 - **100% sprint commitment** across production releases while leading cross-functional Agile teams
 - B.Tech, Electronics and Communication Engineering, QIS Institute of Technology (2020)
